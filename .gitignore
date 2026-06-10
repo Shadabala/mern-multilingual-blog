@@ -1,0 +1,41 @@
+# Dependencies
+node_modules/
+/client/node_modules/
+/server/node_modules/
+
+# Local Environment Variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+/client/.env
+/server/.env
+
+# Production Builds
+/client/build/
+dist/
+
+# Server Local Uploads / Media Storage
+/server/uploads/
+
+# Temporary and test/scrap files
+/server/curl_test*.txt
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# IDEs and Editors
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# System Files
+.DS_Store
+Thumbs.db

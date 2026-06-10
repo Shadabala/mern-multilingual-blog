@@ -1,0 +1,130 @@
+{
+    "navbar": {
+        "home": "Home",
+        "blogs": "Blogs",
+        "login": "Login",
+        "dashboard": "Dashboard",
+        "about": "About",
+        "contact": "Contact",
+        "write": "Write",
+        "signedInAs": "Signed in as",
+        "logout": "Logout",
+        "signIn": "Sign In",
+        "payments": "Payment History"
+    },
+    "blog": {
+        "latest": "Latest Blogs",
+        "readMore": "Read More",
+        "category": "All"
+    },
+    "home": {
+        "welcome": "Welcome to My Blog",
+        "subtitle": "A place where I share my thoughts and experiences",
+        "readMore": "Read More",
+        "search": "Search blogs, topics, authors...",
+        "noPosts": "No posts found",
+        "tryDifferentSearch": "Try a different search term",
+        "noPublishedPosts": "No published posts in this category yet"
+    },
+    "about": {
+        "title": "About Me",
+        "welcome": "Welcome to My Blog",
+        "subtitle": "A place where I share my thoughts and experiences"
+    },
+    "dashboard": {
+        "title": "My Dashboard",
+        "subtitle": "Manage your blog posts here. Drafts are only visible to you.",
+        "create": "Create New Blog",
+        "empty": {
+            "title": "You haven't written any blogs yet",
+            "subtitle": "Share your ideas with the world today.",
+            "btn": "Start Writing"
+        }
+    },
+    "payments": {
+        "title": "Payment History",
+        "subtitle": "Track all payments made to upgrade your blogs to Premium.",
+        "post": "Post Title",
+        "amount": "Amount",
+        "date": "Date",
+        "status": "Status",
+        "reference": "Reference ID",
+        "copy": "Copy ID",
+        "deletedPost": "Deleted Post",
+        "status.success": "SUCCESS",
+        "status.pending": "PENDING",
+        "status.failed": "FAILED",
+        "empty": {
+            "title": "No transaction records found",
+            "subtitle": "When you upgrade any of your blog posts to Premium, payments will show up here."
+        }
+    },
+    "contact": {
+        "title": "Contact Me",
+        "welcome": "Welcome to My Blog",
+        "subtitle": "A place where I share my thoughts and experiences"
+    },
+    "login": {
+        "title": "Login",
+        "enterUsername": "Enter Username or Email",
+        "enterPassword": "Enter Password",
+        "createAccount": "Create Account",
+        "forgotPassword": "Forgot Password?",
+        "noAccount": "Don't have an account?",
+        "or": "OR",
+        "signIn": "Sign In",
+        "username": "Username",
+        "password": "Password"
+    },
+    "register": {
+        "title": "Sign Up",
+        "name": "Enter Name",
+        "username": "Enter Username",
+        "email": "Enter Email",
+        "password": "Enter Password",
+        "btn": "Create Account",
+        "alreadyHaveAccount": "Already have an account?"
+    },
+    "post": {
+        "general": "General",
+        "published": "Published",
+        "draft": "Draft",
+        "edit": "Edit",
+        "delete": "Delete",
+        "cancel": "Cancel",
+        "update": "Update",
+        "save": "Save",
+        "publish": "Publish to Public",
+        "unpublish": "Unpublish to Draft",
+        "publishNow": "Publish Now",
+        "saveDraft": "Save Draft",
+        "updateDraft": "Update Draft",
+        "saveChanges": "Save Changes",
+        "addCover": "Add a Cover Image",
+        "changeCover": "Change Cover Image",
+        "coverHint": "High quality images make your story inviting",
+        "titlePlaceholder": "Blog Title...",
+        "storyPlaceholder": "Tell your story...",
+        "selectCategory": "Select Category",
+        "editTitle": "Edit Post",
+        "deleteTitle": "Delete Post",
+        "confirmDelete": "Are you sure you want to delete this post?",
+        "comments": "Comments",
+        "noComments": "No comments yet. Be the first to share your thoughts!",
+        "postComment": "Post Comment",
+        "shareThoughts": "Share your thoughts...",
+        "namePlaceholder": "Your name (displayed with comment)",
+        "joinConversation": "Join the conversation",
+        "loginToComment": "Please log in or create an account to post a comment.",
+        "logIn": "Log In",
+        "signUp": "Sign Up",
+        "enterName": "Please enter your name",
+        "emptyComment": "Comment cannot be empty",
+        "create": {
+            "titleIsRequired": "English Title is required",
+            "categoryRequired": "Please select a category",
+            "contentRequired": "English Content cannot be empty",
+            "error": "An error occurred while saving"
+        }
+    }
+}
